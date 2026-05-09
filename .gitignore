@@ -1,0 +1,20 @@
+# Virtual environments
+cubesat_env/
+
+# Data and large artifacts
+data/
+models/
+reports/
+
+# Docs not intended for GitHub
+docs/
+
+# OS / editor files
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
+.vscode/
+
+# Kaggle artifacts
+*.zip
